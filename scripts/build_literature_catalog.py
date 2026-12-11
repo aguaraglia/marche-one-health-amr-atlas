@@ -23,6 +23,13 @@ for r in rows:
     link = f"{r['place']}. Scala: {SCALE[r['scale']]}."
     if r.get("fulltext_check","").startswith("Testo integrale"):
         link += " Luogo verificato sul testo integrale."
+    # method_note: caveat pubblica (conteggi, non tassi). Non va nel place, perché
+    # la parentesi finale di place diventa l'organismo del popup.
+    note = (r.get("method_note") or "").strip()
+    if note:
+        if "%" in note:
+            raise SystemExit(f"{r['pmid']}: method_note non può contenere percentuali")
+        link += " " + note
     records.append({
         "id": f"pubmed_{r['pmid']}", "year": int(r["year"]), "title": r["title"],
         "authors": f"{s['sortfirstauthor']} et al." if len(s.get("authors", [])) > 1 else s["sortfirstauthor"],
@@ -31,11 +38,14 @@ for r in rows:
         "source_url": f"https://pubmed.ncbi.nlm.nih.gov/{r['pmid']}/"})
 records.sort(key=lambda x: (-x["year"], x["id"]))
 out = {"schema_version": "1.0", "edition": "marche_amr_atlas",
-       "selection_note": ("Selezione curata e aggiornata il 2026-11-20: studi regionali o locali con collegamento "
+       "selection_note": ("Selezione curata il 2026-11-20 e aggiornata il 2026-12-11: studi regionali o locali con collegamento "
                           "territoriale esplicito alle Marche (titolo/abstract, o testo integrale open access per i casi "
                           "dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola "
                           "resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una "
-                          "revisione sistematica e gli studi locali non sono trasformati in stime regionali."),
+                          "revisione sistematica e gli studi locali non sono trasformati in stime regionali. "
+                          "PMID 43106727 è inserito solo come conteggio di isolati: i tassi di resistenza del paper sono nazionali "
+                          "(Italia vs Spagna); la provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati "
+                          "nella Data Availability; 14 isolati italiani non hanno regione dichiarata."),
        "records": records}
 (ROOT / "public/data/literature-catalog.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 print(len(records))
