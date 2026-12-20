@@ -7,7 +7,7 @@ base delle edizioni Umbria e Toscana.
 
 La letteratura pubblicata con collegamento territoriale esplicito alle Marche
 è concentrata su Ancona (AOU delle Marche - Ospedali Riuniti, presidio di
-Torrette). Ne restano 23 inclusi (20 novembre 2026): 10 a scala regionale,
+Torrette). Ne restano 24 inclusi (11 dicembre 2026): 11 a scala regionale,
 10 di struttura, 2 sui comuni e 1 sulla provincia (fiume Chienti, Macerata e
 Fermo).
 
@@ -33,7 +33,7 @@ Sei layer (AMR umana, veterinaria, alimentare, ambientale, fauna selvatica,
 contorno regionale):
 
 - AMR umana: 5 elementi, 12 studi (3 punti ospedalieri; comuni di Fano e Ancona, e di Ancona e Fabriano);
-- AMR veterinaria: 1 elemento (regione), 1 studio;
+- AMR veterinaria: 1 elemento (regione), 2 studi. PMID 43106727 (Massacci et al. 2026, Streptococcus suis sierotipo 9, CC BY 4.0) entra solo come conteggio: 12 isolati da suini nelle Marche, 2018-2024, di cui 6 ST123. I tassi di resistenza del paper sono nazionali (Italia vs Spagna). La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability; 14 isolati italiani non hanno regione dichiarata;
 - AMR alimentare: 1 elemento (regione), 5 studi;
 - AMR ambientale: 2 elementi, 3 studi (regione; province di Macerata e Fermo, fiume Chienti);
 - AMR nella fauna selvatica: nessun elemento;
@@ -49,7 +49,7 @@ Regione Marche, ARS Marche, AOU delle Marche, INRCA, AST, ARPA Marche, IZSUM
 e il PDF OsMed sono esclusi: vedi `metadata/EXCLUDED_SOURCES.md`.
 
 Il conteggio in homepage e in pubblicazioni legge
-`public/data/literature-catalog.json` (23).
+`public/data/literature-catalog.json` (24).
 
 ## Pagine
 

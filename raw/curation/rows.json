@@ -4660,5 +4660,24 @@
   "fulltext_check": "",
   "pmid_verified": "si",
   "doi_verified": "si"
+ },
+ {
+  "pmid": "43106727",
+  "doi": "10.1155/tbed/1408627",
+  "year": "2026",
+  "first_author": "Massacci",
+  "title": "Genomic Characterization of Streptococcus suis Serotype 9 Sequence Type 123 Reveals Emerging Beta-Lactam Reduced Susceptibility in Italy and Spain.",
+  "sector": "veterinaria_amr",
+  "scale": "regione",
+  "place": "Marche (Streptococcus suis sierotipo 9, 12 isolati da suini, 2018-2024, di cui 6 ST123)",
+  "province": "(regione)",
+  "facility": "",
+  "geo_key": "reg",
+  "decision": "include",
+  "reason": "12 isolati di Streptococcus suis sierotipo 9 da suini nelle Marche, 2018-2024, di cui 6 ST123, nel campo geo_loc_name dei BioSample citati nella Data Availability. Licenza CC BY 4.0. L'afferenza IZSUM non è la provenienza degli isolati. Inserito solo come conteggio: i tassi di resistenza del paper sono nazionali (Italia vs Spagna).",
+  "fulltext_check": "Letto il testo integrale (Europe PMC/PMC, CC BY 4.0): le regioni italiane non sono nominate; i tassi di resistenza ai beta-lattamici sono aggregati Italia vs Spagna. Provenienza regionale dal campo geo_loc_name dei BioSample citati nella Data Availability (PRJNA717238, PRJNA962302, PRJNA604689; 164 BioSample, 83 Italia e 81 Spagna). Il paper dichiara 85 isolati italiani: 2 non sono nella lista di accession. 14 isolati italiani non hanno regione dichiarata. Non trasformare i tassi in una prevalenza regionale.",
+  "pmid_verified": "si",
+  "doi_verified": "si (Crossref 1.00)",
+  "method_note": "Per PMID 43106727: sono conteggi di isolati (12 da suini nelle Marche, 2018-2024, di cui 6 ST123), non tassi né prevalenze di resistenza regionali. I tassi di resistenza del paper sono nazionali (Italia vs Spagna). La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability; 14 isolati italiani non hanno regione dichiarata. Il paper dichiara 85 isolati italiani: i BioSample citati ne elencano 83, e 2 isolati italiani non sono nella lista di accession."
  }
 ]

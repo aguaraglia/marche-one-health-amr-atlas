@@ -89,13 +89,18 @@ def main():
         else:
             raise SystemExit(f"geo_key sconosciuta: {key}")
         studies = [card(s) for s in ids]
+        # method_note resta sul poligono condiviso e nomina il PMID, così non
+        # viene letta come un tasso dello studio accanto.
+        extras = [(rows[s].get("method_note") or "").strip() for s in ids]
+        extras = [n for n in extras if n]
+        geography_note = NOTE if not extras else NOTE + " " + " ".join(extras)
         layers[layer].append({"type": "Feature", "geometry": geom, "properties": {
             "place": place, "geography_level": level, "geography_basis": basis,
             "study_count": len(studies), "study_ids": "; ".join(s["id"] for s in studies),
             "authors": " | ".join(s["authors"] for s in studies), "year": " | ".join(s["year"] for s in studies),
             "title": " | ".join(s["title"] for s in studies), "sector": " | ".join(s["sector"] for s in studies),
             "organism": " | ".join(s["organism"] for s in studies), "doi": " | ".join(s["doi"] for s in studies),
-            "geography_note": NOTE}})
+            "geography_note": geography_note}})
         placed.update(ids)
     if placed != set(by_id):
         raise SystemExit(f"Copertura incompleta: {sorted(set(by_id)-placed)}")
