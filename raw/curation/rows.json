@@ -4679,5 +4679,24 @@
   "pmid_verified": "si",
   "doi_verified": "si (Crossref 1.00)",
   "method_note": "Per PMID 43106727: sono conteggi di isolati (12 da suini nelle Marche, 2018-2024, di cui 6 ST123), non tassi né prevalenze di resistenza regionali. I tassi di resistenza del paper sono nazionali (Italia vs Spagna). La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability; 14 isolati italiani non hanno regione dichiarata. Il paper dichiara 85 isolati italiani: i BioSample citati ne elencano 83, e 2 isolati italiani non sono nella lista di accession."
+ },
+ {
+  "pmid": "43177611",
+  "doi": "10.3390/foods15234327",
+  "year": "2026",
+  "first_author": "Primavilla",
+  "title": "Co-Occurrence of Antibiotic Resistance and Antiseptic Tolerance in Staphylococci Isolated from Food Handlers and Kitchen Surfaces in Collective Catering Facilities.",
+  "sector": "alimentare",
+  "scale": "regione",
+  "place": "Umbria+Marche, ristorazione collettiva per utenti fragili (Staphylococcus da mani degli addetti e superfici cucina, 2021-2025; dati aggregati Umbria+Marche)",
+  "province": "(regione)",
+  "facility": "",
+  "geo_key": "reg",
+  "decision": "include",
+  "reason": "Il testo integrale nomina Umbria e Marche (ristorazione collettiva per utenti fragili, 2021-2025). Include resistenza antibiotica e tolleranza ai biocidi: non è uno studio di sola resistenza ai biocidi. Licenza CC BY 4.0. I numeri non sono separati tra le due regioni: restano aggregati Umbria+Marche, senza tassi regionali delle Marche.",
+  "fulltext_check": "Testo integrale Europe PMC/PMC13858820 letto (CC BY 4.0): 'collective catering facilities for vulnerable users across central Italy (Umbria and Marche regions) between 2021 and 2025'. 268 isolati di Staphylococcus (197 da mani degli addetti, 71 da superfici cucina), 12 specie, 260/268 coagulasi-negativi. 188/268 resistenti ad almeno 1 degli 8 antibiotici, 27/268 MDR. Ridotta sensibilità al benzalconio cloruro in 93/268 e alla clorexidina in 55/268; 119/268 portano qacA/B e/o smr. I risultati non sono stratificati per regione: nessun tasso regionale delle Marche.",
+  "pmid_verified": "si",
+  "doi_verified": "si (Crossref 1.00)",
+  "method_note": "Per PMID 43177611: i risultati sono aggregati Umbria+Marche. Il testo integrale nomina le regioni Umbria e Marche, ma non separa i numeri tra le due regioni; non sono tassi regionali delle Marche e non vanno ricalcolati per regione. 268 isolati di Staphylococcus (197 da mani degli addetti, 71 da superfici cucina), 12 specie, 260 coagulasi-negativi. 188 isolati resistenti ad almeno 1 degli 8 antibiotici testati, 27 multiresistenti. Ridotta sensibilità al benzalconio cloruro in 93 isolati e alla clorexidina in 55; 119 portano qacA/B e/o smr (smr associato a tolleranza al benzalconio; presenza di geni di tolleranza associata a resistenza alla gentamicina). Licenza CC BY 4.0."
  }
 ]
