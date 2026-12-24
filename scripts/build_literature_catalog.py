@@ -38,14 +38,16 @@ for r in rows:
         "source_url": f"https://pubmed.ncbi.nlm.nih.gov/{r['pmid']}/"})
 records.sort(key=lambda x: (-x["year"], x["id"]))
 out = {"schema_version": "1.0", "edition": "marche_amr_atlas",
-       "selection_note": ("Selezione curata il 2026-11-20 e aggiornata il 2026-12-11: studi regionali o locali con collegamento "
+       "selection_note": ("Selezione curata il 2026-11-20 e aggiornata il 2026-12-20: studi regionali o locali con collegamento "
                           "territoriale esplicito alle Marche (titolo/abstract, o testo integrale open access per i casi "
                           "dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola "
                           "resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una "
                           "revisione sistematica e gli studi locali non sono trasformati in stime regionali. "
                           "PMID 43106727 è inserito solo come conteggio di isolati: i tassi di resistenza del paper sono nazionali "
                           "(Italia vs Spagna); la provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati "
-                          "nella Data Availability; 14 isolati italiani non hanno regione dichiarata."),
+                          "nella Data Availability; 14 isolati italiani non hanno regione dichiarata. "
+                          "PMID 43177611 entra con risultati aggregati Umbria+Marche: il testo integrale non separa i numeri "
+                          "tra le due regioni e non si derivano tassi regionali delle Marche."),
        "records": records}
 (ROOT / "public/data/literature-catalog.json").write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 print(len(records))
