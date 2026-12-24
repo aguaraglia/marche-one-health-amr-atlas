@@ -7,7 +7,7 @@ base delle edizioni Umbria e Toscana.
 
 La letteratura pubblicata con collegamento territoriale esplicito alle Marche
 è concentrata su Ancona (AOU delle Marche - Ospedali Riuniti, presidio di
-Torrette). Ne restano 23 inclusi (20 novembre 2026): 10 a scala regionale,
+Torrette). Ne restano 25 inclusi (20 dicembre 2026): 12 a scala regionale,
 10 di struttura, 2 sui comuni e 1 sulla provincia (fiume Chienti, Macerata e
 Fermo).
 
@@ -33,8 +33,8 @@ Sei layer (AMR umana, veterinaria, alimentare, ambientale, fauna selvatica,
 contorno regionale):
 
 - AMR umana: 5 elementi, 12 studi (3 punti ospedalieri; comuni di Fano e Ancona, e di Ancona e Fabriano);
-- AMR veterinaria: 1 elemento (regione), 1 studio;
-- AMR alimentare: 1 elemento (regione), 5 studi;
+- AMR veterinaria: 1 elemento (regione), 2 studi. PMID 43106727 (Massacci et al. 2026, Streptococcus suis sierotipo 9, CC BY 4.0) entra solo come conteggio: 12 isolati da suini nelle Marche, 2018-2024, di cui 6 ST123. I tassi di resistenza del paper sono nazionali (Italia vs Spagna). La provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability; 14 isolati italiani non hanno regione dichiarata;
+- AMR alimentare: 1 elemento (regione), 6 studi. PMID 43177611 (Primavilla et al. 2026, Staphylococcus da addetti e superfici nella ristorazione collettiva, CC BY 4.0) entra con risultati aggregati Umbria+Marche: 268 isolati (197 da mani, 71 da superfici), 12 specie, 97,0% coagulasi-negativi; 70,1% resistenti ad almeno 1 degli 8 antibiotici, 10,1% MDR; ridotta sensibilità al benzalconio cloruro 34,7% e alla clorexidina 20,5%; 44,4% porta qacA/B e/o smr. Il testo integrale non separa i numeri tra Umbria e Marche: non sono tassi regionali delle Marche;
 - AMR ambientale: 2 elementi, 3 studi (regione; province di Macerata e Fermo, fiume Chienti);
 - AMR nella fauna selvatica: nessun elemento;
 - studi a scala regionale: 1 elemento, 2 studi umani.
@@ -49,7 +49,7 @@ Regione Marche, ARS Marche, AOU delle Marche, INRCA, AST, ARPA Marche, IZSUM
 e il PDF OsMed sono esclusi: vedi `metadata/EXCLUDED_SOURCES.md`.
 
 Il conteggio in homepage e in pubblicazioni legge
-`public/data/literature-catalog.json` (23).
+`public/data/literature-catalog.json` (25).
 
 ## Pagine
 
