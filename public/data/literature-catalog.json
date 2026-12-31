@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "edition": "marche_amr_atlas",
-  "selection_note": "Selezione curata il 2026-11-20 e aggiornata il 2026-12-20: studi regionali o locali con collegamento territoriale esplicito alle Marche (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali. PMID 43106727 è inserito solo come conteggio di isolati: i tassi di resistenza del paper sono nazionali (Italia vs Spagna); la provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability; 14 isolati italiani non hanno regione dichiarata. PMID 43177611 entra con risultati aggregati Umbria+Marche: il testo integrale non separa i numeri tra le due regioni e non si derivano tassi regionali delle Marche.",
+  "selection_note": "Selezione curata il 2026-11-20 e aggiornata il 2026-12-31: studi regionali o locali con collegamento territoriale esplicito alle Marche (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali. PMID 43106727 è inserito solo come conteggio di isolati: i tassi di resistenza del paper sono nazionali (Italia vs Spagna); la provenienza regionale deriva dai metadati NCBI BioSample (geo_loc_name) citati nella Data Availability; 14 isolati italiani non hanno regione dichiarata. PMID 43177611 entra con risultati aggregati Umbria+Marche: il testo integrale non separa i numeri tra le due regioni e non si derivano tassi regionali delle Marche. rs-12160603 è un preprint Research Square (versione 1, 2026-12-30), non sottoposto a revisione paritaria: resta etichettato come preprint. Nessun PMID assegnato. Licenza CC BY 4.0.",
   "records": [
     {
       "id": "pubmed_43106727",
@@ -26,6 +26,22 @@
       "pmid": "43177611",
       "doi": "10.3390/foods15234327",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43177611/"
+    },
+    {
+      "id": "rs_12160603",
+      "year": 2026,
+      "title": "Clinical features, risk factors, and outcome in infections sustained by Cefiderocol-resistant Acinetobacter baumannii: a retrospective observational study",
+      "authors": "Perticaroli V et al.",
+      "journal": "Research Square",
+      "scope": "healthcare_amr",
+      "geographic_link": "AOU delle Marche, Ancona (A. baumannii resistente a cefiderocol). Scala: struttura nominata. Luogo verificato sul testo integrale. Per rs-12160603: preprint Research Square versione 1, depositato il 2026-12-30, non sottoposto a revisione paritaria (Under Review). Licenza CC BY 4.0. Nessun PMID assegnato. 94 pazienti e 123 episodi, isolati non rettali di A. baumannii con MIC del cefiderocol superiore a 2 mg/L, 1 gennaio 2022-22 settembre 2026, presso AOU delle Marche, Ancona. Fallimento clinico in 55 episodi su 123. Nel modello multivariato l'età avanzata resta l'unico predittore indipendente (aOR 1,04 per anno). Sottogruppo di 45 pazienti trattati con cefiderocol: combinazione con fosfomicina n=7, di cui 5 successi. Il preprint nomina AOU delle Marche, Ancona, e non nomina Torrette; il segnaposto è il presidio di Torrette per la regola dell'atlante sull'ospedale universitario di Ancona. I risultati non sono una prevalenza regionale.",
+      "pmid": null,
+      "doi": "10.21203/rs.3.rs-12160603/v1",
+      "source_url": "https://www.researchsquare.com/article/rs-12160603/v1",
+      "license": "CC BY 4.0",
+      "publication_type": "preprint",
+      "peer_review_status": "non sottoposto a revisione paritaria",
+      "version": "v1"
     },
     {
       "id": "pubmed_40519342",

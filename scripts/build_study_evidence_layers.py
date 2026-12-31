@@ -45,7 +45,16 @@ def merge(geoms):
 def main():
     catalog = load_json(ROOT / "public/data/literature-catalog.json")
     by_id = {r["id"]: r for r in catalog["records"]}
-    rows = {f"pubmed_{r['pmid']}": r for r in load_json(ROOT / "raw/curation/rows.json") if r["decision"] == "include"}
+
+    def study_id(row):
+        if row.get("id"):
+            return row["id"]
+        pmid = (row.get("pmid") or "").strip()
+        if pmid:
+            return f"pubmed_{pmid}"
+        raise SystemExit("riga inclusa senza id né pmid")
+
+    rows = {study_id(r): r for r in load_json(ROOT / "raw/curation/rows.json") if r["decision"] == "include"}
     if set(rows) != set(by_id):
         raise SystemExit("Catalogo e righe incluse non coincidono")
     mun = {f["properties"]["name"]: f["geometry"] for f in load_json(ROOT / "public/geography/atlas_municipalities.geojson")["features"]}
