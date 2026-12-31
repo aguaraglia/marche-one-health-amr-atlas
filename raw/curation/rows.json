@@ -4699,4 +4699,32 @@
   "doi_verified": "si (Crossref 1.00)",
   "method_note": "Per PMID 43177611: i risultati sono aggregati Umbria+Marche. Il testo integrale nomina le regioni Umbria e Marche, ma non separa i numeri tra le due regioni; non sono tassi regionali delle Marche e non vanno ricalcolati per regione. 268 isolati di Staphylococcus (197 da mani degli addetti, 71 da superfici cucina), 12 specie, 260 coagulasi-negativi. 188 isolati resistenti ad almeno 1 degli 8 antibiotici testati, 27 multiresistenti. Ridotta sensibilità al benzalconio cloruro in 93 isolati e alla clorexidina in 55; 119 portano qacA/B e/o smr (smr associato a tolleranza al benzalconio; presenza di geni di tolleranza associata a resistenza alla gentamicina). Licenza CC BY 4.0."
  }
+,
+ {
+  "id": "rs_12160603",
+  "pmid": "",
+  "doi": "10.21203/rs.3.rs-12160603/v1",
+  "year": "2026",
+  "first_author": "Perticaroli",
+  "authors": "Perticaroli V et al.",
+  "journal": "Research Square",
+  "title": "Clinical features, risk factors, and outcome in infections sustained by Cefiderocol-resistant Acinetobacter baumannii: a retrospective observational study",
+  "sector": "healthcare_amr",
+  "scale": "struttura",
+  "place": "AOU delle Marche, Ancona (A. baumannii resistente a cefiderocol)",
+  "province": "Ancona",
+  "facility": "AOU delle Marche, Ospedali Riuniti (presidio di Torrette), Ancona",
+  "geo_key": "pt:aoum",
+  "decision": "include",
+  "reason": "Preprint Research Square v1, non sottoposto a revisione paritaria. Testo: Azienda Ospedaliero-Universitaria delle Marche (Ancona, Italy); A. baumannii resistente a cefiderocol. Licenza CC BY 4.0. Nessun PMID. Segnaposto Torrette per la regola sull'ospedale universitario di Ancona.",
+  "fulltext_check": "Testo integrale Research Square v1 letto (CC BY 4.0): 'A retrospective single-center observational study was conducted at Azienda Ospedaliero-Universitaria delle Marche (Ancona, Italy)'. Il testo non nomina Torrette. 94 pazienti, 123 episodi, 1 gennaio 2022-22 settembre 2026. Preprint, Under Review.",
+  "pmid_verified": "n.d. (nessun PMID; Europe PMC PPR1405046)",
+  "doi_verified": "si (Crossref; DOI 10.21203/rs.3.rs-12160603/v1)",
+  "source_url": "https://www.researchsquare.com/article/rs-12160603/v1",
+  "license": "CC BY 4.0",
+  "publication_type": "preprint",
+  "peer_review_status": "non sottoposto a revisione paritaria",
+  "version": "v1",
+  "method_note": "Per rs-12160603: preprint Research Square versione 1, depositato il 2026-12-30, non sottoposto a revisione paritaria (Under Review). Licenza CC BY 4.0. Nessun PMID assegnato. 94 pazienti e 123 episodi, isolati non rettali di A. baumannii con MIC del cefiderocol superiore a 2 mg/L, 1 gennaio 2022-22 settembre 2026, presso AOU delle Marche, Ancona. Fallimento clinico in 55 episodi su 123. Nel modello multivariato l'età avanzata resta l'unico predittore indipendente (aOR 1,04 per anno). Sottogruppo di 45 pazienti trattati con cefiderocol: combinazione con fosfomicina n=7, di cui 5 successi. Il preprint nomina AOU delle Marche, Ancona, e non nomina Torrette; il segnaposto è il presidio di Torrette per la regola dell'atlante sull'ospedale universitario di Ancona. I risultati non sono una prevalenza regionale."
+ }
 ]

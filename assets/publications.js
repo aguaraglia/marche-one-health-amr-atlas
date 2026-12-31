@@ -38,12 +38,17 @@
     const query = (literatureSearch.value || '').trim().toLocaleLowerCase('it');
     const scope = literatureScope.value;
     const filtered = literatureRecords.filter(item => {
-      const haystack = [item.title, item.authors, item.journal, item.geographic_link].join(' ').toLocaleLowerCase('it');
+      const haystack = [item.title, item.authors, item.journal, item.geographic_link, item.license, item.publication_type, item.peer_review_status].join(' ').toLocaleLowerCase('it');
       return (!query || haystack.includes(query)) && (scope === 'ALL' || item.scope === scope);
     });
     const place = cfg.literaturePlacePhrase || 'alle Marche';
     literatureSummary.textContent = `${filtered.length} di ${literatureRecords.length} articoli con collegamento territoriale esplicito ${place}.`;
-    literatureRows.innerHTML = filtered.map(item => `<tr><td>${esc(item.year)}</td><td>${item.source_url ? `<strong><a href="${esc(item.source_url)}" target="_blank" rel="noreferrer">${esc(item.title)}</a></strong>` : `<strong>${esc(item.title)}</strong>`}<br><small>${esc(item.authors || '')}${item.doi ? ` · DOI ${esc(item.doi)}` : ''}</small></td><td>${esc(item.journal)}</td><td>${esc(labels[item.scope] || item.scope || 'Studio')}</td><td>${esc(item.geographic_link || '')}</td><td><a href="${esc(item.source_url)}" target="_blank" rel="noreferrer">PubMed ↗</a></td></tr>`).join('') || '<tr><td colspan="6">Nessun articolo corrisponde ai filtri.</td></tr>';
+    literatureRows.innerHTML = filtered.map(item => {
+      const pubmed = /pubmed\.ncbi\.nlm\.nih\.gov/.test(item.source_url || '');
+      const sourceLabel = pubmed ? 'PubMed ↗' : 'Fonte ↗';
+      const status = [item.publication_type === 'preprint' ? 'Preprint, non sottoposto a revisione paritaria' : '', item.version ? `versione ${item.version}` : '', item.license || ''].filter(Boolean).join(' · ');
+      return `<tr><td>${esc(item.year)}</td><td>${item.source_url ? `<strong><a href="${esc(item.source_url)}" target="_blank" rel="noreferrer">${esc(item.title)}</a></strong>` : `<strong>${esc(item.title)}</strong>`}<br><small>${esc(item.authors || '')}${item.doi ? ` · DOI ${esc(item.doi)}` : ''}${status ? ` · ${esc(status)}` : ''}</small></td><td>${esc(item.journal)}</td><td>${esc(labels[item.scope] || item.scope || 'Studio')}</td><td>${esc(item.geographic_link || '')}</td><td><a href="${esc(item.source_url)}" target="_blank" rel="noreferrer">${sourceLabel}</a></td></tr>`;
+    }).join('') || '<tr><td colspan="6">Nessun articolo corrisponde ai filtri.</td></tr>';
   };
 
   fetchCatalog(literatureUrl).then(catalog => {

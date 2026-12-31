@@ -6,9 +6,9 @@
       "publication_status": "public_approved",
       "publisher": "Studi pubblicati",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/",
-      "license_status": "Sintesi della letteratura curata. Nessun identificativo di azienda, paziente o campione. Il segnaposto non è una prevalenza.",
+      "license_status": "Sintesi della letteratura curata. Nessun identificativo di azienda, paziente o campione. Il segnaposto non è una prevalenza. Include il preprint Research Square rs-12160603 (CC BY 4.0), non sottoposto a revisione paritaria.",
       "validation_status": "passed",
-      "source_date": "2026-11-20",
+      "source_date": "2026-12-31",
       "defaultVisible": true,
       "labelProperty": "place",
       "popupFields": [
